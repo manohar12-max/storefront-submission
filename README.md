@@ -1,7 +1,7 @@
 # Storefront Take-home Notes
 
 ### Time
-About 75 minutes.
+About 5hr 44 minutes.
 
 ### Future improvements
 If I had more time, I'd definitely add some smoother entrance animations for the product grid and maybe a "slide-in" effect for the cart items. I'd also look into adding skeleton loaders for better perceived performance and a more robust focus trap for the drawer accessibility.
