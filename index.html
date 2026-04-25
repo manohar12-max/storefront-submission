@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Storefront</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="plp.css">
+</head>
+
+<body>
+
+  <header class="plpHeader">
+    <nav class="plpNav">
+      <div class="plpNavLeft">
+        <button class="plpMenuToggle" data-menu-toggle aria-label="Toggle menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+        </button>
+        <a href="/" class="plpLogo">NORTHGRAIN</a>
+      </div>
+      <div class="plpNavCenter">
+        <a href="#" class="plpNavLink">Shop</a>
+        <a href="#" class="plpNavLink">About</a>
+      </div>
+      <div class="plpNavRight">
+        <button class="plpCartToggle" data-cart-toggle aria-label="Open cart">
+          Cart
+          <span class="plpCartBadge" data-cart-count style="display: none;">0</span>
+        </button>
+      </div>
+    </nav>
+    <div class="plpMobileMenu" data-mobile-menu>
+      <a href="#" class="plpMobileNavLink">Shop</a>
+      <a href="#" class="plpMobileNavLink">About</a>
+    </div>
+  </header>
+
+  <main class="plpMain">
+    <div class="plpContainer">
+      <header class="plpShopHead">
+        <h1 class="plpShopTitle" data-shop-title></h1>
+        <p class="plpShopSubtitle" data-shop-subtitle></p>
+      </header>
+
+      <div class="plpGrid" data-grid-mount></div>
+    </div>
+  </main>
+
+  <div class="plpDrawerWrapper" data-drawer-mount aria-hidden="true">
+    <div class="plpDrawerOverlay" data-drawer-close></div>
+    <div class="plpDrawer">
+      <div class="plpDrawerHead">
+        <h2 class="plpDrawerTitle">Your Cart</h2>
+        <button class="plpDrawerClose" data-drawer-close aria-label="Close cart">&times;</button>
+      </div>
+      <div class="plpDrawerBody" data-drawer-body></div>
+      <div class="plpDrawerFoot" data-drawer-foot></div>
+    </div>
+  </div>
+
+  <div class="plpToast" data-toast aria-live="polite"></div>
+
+  <script>
+    window.shopifyLiquidValuesPLP = {
+      collectionTitle: "Drinkware",
+      collectionSubtitle: "Small-batch ceramics and glassware.",
+      products: [
+        {
+          id: "1",
+          name: "Lumen Ceramic Mug",
+          price: 1290,
+          compareAtPrice: 1590,
+          category: "Drinkware",
+          gradient: "linear-gradient(135deg, #e8e1d5 0%, #c9bfae 100%)",
+          variants: [
+            { id: "101", name: "Ivory" },
+            { id: "102", name: "Charcoal" }
+          ]
+        },
+        {
+          id: "2",
+          name: "Harbor Tumbler",
+          price: 890,
+          category: "Drinkware",
+          gradient: "linear-gradient(135deg, #e5e7eb 0%, #9ca3af 100%)",
+          variants: [
+            { id: "201", name: "Smoke" },
+            { id: "202", name: "Clear" }
+          ]
+        },
+        {
+          id: "3",
+          name: "Kiln Carafe",
+          price: 2190,
+          category: "Drinkware",
+          gradient: "linear-gradient(135deg, #e5c1a1 0%, #a67c52 100%)",
+          variants: [
+            { id: "301", name: "Terracotta" },
+            { id: "302", name: "Clay" }
+          ]
+        },
+        {
+          id: "4",
+          name: "Basin Bowl",
+          price: 1450,
+          compareAtPrice: 1750,
+          category: "Tableware",
+          gradient: "linear-gradient(135deg, #f9fafb 0%, #d1d5db 100%)",
+          variants: [
+            { id: "401", name: "Small" },
+            { id: "402", name: "Large" }
+          ]
+        },
+        {
+          id: "5",
+          name: "Ember Teapot",
+          price: 2890,
+          category: "Drinkware",
+          gradient: "linear-gradient(135deg, #d4c3a1 0%, #8a7a5c 100%)",
+          variants: [
+            { id: "501", name: "Clay" },
+            { id: "502", name: "Basalt" }
+          ]
+        },
+        {
+          id: "6",
+          name: "Drift Saucer (Set of 2)",
+          price: 990,
+          category: "Tableware",
+          gradient: "linear-gradient(135deg, #fdfcfb 0%, #e0dbbd 100%)",
+          variants: [
+            { id: "601", name: "Sand" },
+            { id: "602", name: "Mist" }
+          ]
+        }
+      ]
+    };
+  </script>
+
+  <script src="plp.js"></script>
+</body>
+
+</html>
